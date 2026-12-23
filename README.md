@@ -41,4 +41,4 @@ In Vivado, set the file type of both `.v` files to **SystemVerilog** and select 
 - Implement the ALU on an FPGA.
 
 ## Author
-Vikram Katoch
+Vikram Kumar

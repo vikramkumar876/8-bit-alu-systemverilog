@@ -24,14 +24,14 @@ An 8-bit arithmetic logic unit (ALU) designed in SystemVerilog and verified usin
 ## Repository Structure
 | File | Description |
 |---|---|
-| [alu_8bit.v](alu_8bit.v) | Main RTL design |
-| [tb_alu8.v](tb_alu8.v) | Self-checking testbench |
+| [alu_8bit.sv](alu_8bit.sv) | Main RTL design |
+| [tb_alu8.sv](tb_alu8.sv) | Self-checking testbench |
 | [simulation_waveform.png](simulation_waveform.png) | Simulation screenshot |
 
 ## Simulation
 The testbench checks all 16 operations and four additional cases covering carry, borrow and signed overflow. All **20 test cases passed** in Verilator.
 
-In Vivado, set the file type of both `.v` files to **SystemVerilog** and select `tb_alu8` as the simulation top.
+In Vivado, add both `.sv` files as **SystemVerilog** sources (RTL design and simulation testbench, respectively) and select `tb_alu8` as the simulation top.
 
 ![8-bit ALU simulation waveform](simulation_waveform.png)
 

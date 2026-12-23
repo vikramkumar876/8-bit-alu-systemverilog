@@ -27,6 +27,12 @@ An 8-bit arithmetic logic unit (ALU) designed in SystemVerilog and verified usin
 | [alu_8bit.sv](alu_8bit.sv) | Main RTL design |
 | [tb_alu8.sv](tb_alu8.sv) | Self-checking testbench |
 | [simulation_waveform.png](simulation_waveform.png) | Simulation screenshot |
+| [elaborated_design.png](elaborated_design.png) | Vivado elaborated RTL design |
+
+## Elaborated Design
+The Vivado elaborated view shows the RTL structure of the 8-bit ALU.
+
+![8-bit ALU elaborated design in Vivado](elaborated_design.png)
 
 ## Simulation
 The testbench checks all 16 operations and four additional cases covering carry, borrow and signed overflow. All **20 test cases passed** in Verilator.
